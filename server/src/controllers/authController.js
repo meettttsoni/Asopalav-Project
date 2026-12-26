@@ -2,8 +2,13 @@ const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 const { readJSON, writeJSON } = require('../utils/jsonStore');
 const { JWT_SECRET, JWT_EXPIRES_IN } = require('../config/env');
+const { ensureDefaultAdmin } = require('../scripts/seedAdmin');
 
 const USERS_FILE = 'users.json';
+
+function normalizeEmail(raw) {
+  return String(raw || '').trim().toLowerCase();
+}
 
 function signToken(user) {
   return jwt.sign(
@@ -26,11 +31,11 @@ function safeUser(user) {
 async function register(req, res, next) {
   try {
     const name = String(req.body.name || '').trim();
-    const email = String(req.body.email || '').trim().toLowerCase();
+    const email = normalizeEmail(req.body.email);
     const password = String(req.body.password || '');
 
-    if (!name || !email || !password) {
-      return res.status(400).json({ success: false, message: 'Name, email, and password are required.' });
+    if (name.length < 2) {
+      return res.status(400).json({ success: false, message: 'Please enter your full name (min 2 characters).' });
     }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       return res.status(400).json({ success: false, message: 'Please enter a valid email address.' });
@@ -38,10 +43,26 @@ async function register(req, res, next) {
     if (password.length < 6) {
       return res.status(400).json({ success: false, message: 'Password must be at least 6 characters.' });
     }
+    if (!/[A-Z]/.test(password)) {
+      return res.status(400).json({
+        success: false,
+        message: 'Password must include at least one uppercase letter (A-Z).'
+      });
+    }
+    if (!/[^A-Za-z0-9]/.test(password)) {
+      return res.status(400).json({
+        success: false,
+        message: 'Password must include at least one special character (e.g. @, #, $, !).'
+      });
+    }
 
     const users = await readJSON(USERS_FILE, []);
-    if (users.some((u) => u.email === email)) {
-      return res.status(409).json({ success: false, message: 'An account with this email already exists.' });
+    if (users.some((u) => normalizeEmail(u.email) === email)) {
+      return res.status(409).json({
+        success: false,
+        code: 'EMAIL_EXISTS',
+        message: 'An account with this email already exists. Please sign in instead.'
+      });
     }
 
     const passwordHash = await bcrypt.hash(password, 10);
@@ -71,22 +92,42 @@ async function register(req, res, next) {
 
 async function login(req, res, next) {
   try {
-    const email = String(req.body.email || '').trim().toLowerCase();
+    const email = normalizeEmail(req.body.email);
     const password = String(req.body.password || '');
 
     if (!email || !password) {
       return res.status(400).json({ success: false, message: 'Email and password are required.' });
     }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      return res.status(400).json({ success: false, message: 'Please enter a valid email address.' });
+    }
 
-    const users = await readJSON(USERS_FILE, []);
-    const user = users.find((u) => u.email === email);
+    let users = await readJSON(USERS_FILE, []);
+    let user = users.find((u) => normalizeEmail(u.email) === email);
+
+    // Self-heal default admin if serverless /tmp was cold-reset
+    const adminEmail = normalizeEmail(process.env.ADMIN_EMAIL || 'admin@asopalav.com');
+    if (!user && email === adminEmail) {
+      await ensureDefaultAdmin();
+      users = await readJSON(USERS_FILE, []);
+      user = users.find((u) => normalizeEmail(u.email) === email);
+    }
+
     if (!user) {
-      return res.status(401).json({ success: false, message: 'Invalid email or password.' });
+      return res.status(401).json({
+        success: false,
+        code: 'INVALID_CREDENTIALS',
+        message: 'Invalid email or password. Please check your credentials and try again.'
+      });
     }
 
     const valid = await bcrypt.compare(password, user.passwordHash);
     if (!valid) {
-      return res.status(401).json({ success: false, message: 'Invalid email or password.' });
+      return res.status(401).json({
+        success: false,
+        code: 'INVALID_CREDENTIALS',
+        message: 'Invalid email or password. Please check your credentials and try again.'
+      });
     }
 
     const token = signToken(user);
