@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "installCommand": "npm install && npm --prefix my-app install && npm --prefix server install",
+  "buildCommand": "CI=false npm --prefix my-app run build",
+  "outputDirectory": "my-app/build",
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "server/src/data/**"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/index.js"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

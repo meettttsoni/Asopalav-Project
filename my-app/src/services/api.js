@@ -1,4 +1,8 @@
-const API_BASE = process.env.REACT_APP_API_URL || 'http://localhost:5001/api';
+const isLocalHost =
+  typeof window !== 'undefined' &&
+  (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
+
+const API_BASE = process.env.REACT_APP_API_URL || (isLocalHost ? 'http://localhost:5001/api' : '/api');
 
 // Deduplicates identical concurrent GET requests (e.g. React StrictMode double-mount in dev)
 const inFlightGets = new Map();

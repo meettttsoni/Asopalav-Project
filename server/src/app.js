@@ -11,6 +11,7 @@ const orderRoutes = require('./routes/orderRoutes');
 const inquiryRoutes = require('./routes/inquiryRoutes');
 const chatRoutes = require('./routes/chatRoutes');
 const adminRoutes = require('./routes/adminRoutes');
+const { ensureDefaultAdmin } = require('./scripts/seedAdmin');
 
 const app = express();
 
@@ -38,6 +39,22 @@ app.use(
   })
 );
 app.use(express.json({ limit: '1mb' }));
+
+let adminSeedPromise = null;
+app.use('/api', async (_req, _res, next) => {
+  try {
+    if (!adminSeedPromise) {
+      adminSeedPromise = ensureDefaultAdmin().catch((err) => {
+        adminSeedPromise = null;
+        console.error('[Seed Admin Error]', err.message);
+      });
+    }
+    await adminSeedPromise;
+    return next();
+  } catch (err) {
+    return next(err);
+  }
+});
 
 app.get('/api/health', (_req, res) => {
   res.json({
