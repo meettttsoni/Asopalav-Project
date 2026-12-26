@@ -1,0 +1,118 @@
+{
+  "announcements": [
+    { "text": "New arrivals · Seen on you · Free shipping above ₹5,000", "code": null },
+    { "text": "Festive Season Offer — 25% Off Orders Above ₹10,000", "code": "FESTIVE25" },
+    { "text": "Personal Bridal Video Shopping — Live From Ahmedabad", "code": null }
+  ],
+  "popularSearches": ["Paithani", "Patola", "Bandhej", "Lehenga", "Kurti", "Silk"],
+  "infoStrip": [
+    { "label": "Delivery across India", "action": null },
+    { "label": "Prices in INR (incl. GST)", "action": null },
+    { "label": "Find a store", "action": "stores" }
+  ],
+  "heroSlides": [
+    {
+      "id": "resham-dhaga",
+      "isArtwork": true,
+      "desktopImage": "https://asopalav.in/cdn/shop/files/Asopalav.in_Resham_Dhaga_Desktop_banner.jpg?v=4124979466980717088&width=1920",
+      "mobileImage": "https://asopalav.in/cdn/shop/files/Asopalav.in-Resham-Dhaga-Mobile_banner.jpg?v=16076751937088464840&width=1200",
+      "alt": "Resham Dhaga — Hand Loomed Sarees",
+      "ctaLabel": "Explore Sarees",
+      "ctaTo": "/category/sarees"
+    },
+    {
+      "id": "rang-utsav",
+      "isArtwork": false,
+      "desktopImage": "https://asopalav.in/cdn/shop/files/PCCHG1390_cf0d0905-f5d5-4666-9128-786c6180891a.jpg?v=1792667969",
+      "mobileImage": "https://asopalav.in/cdn/shop/files/PCCHG1390_cf0d0905-f5d5-4666-9128-786c6180891a.jpg?v=1792667969",
+      "devanagari": "रंगउत्सव",
+      "subtitle": "BRIDAL & PATOLA LEHENGAS",
+      "note": "Handcrafted heirloom silhouettes for wedding celebrations",
+      "alt": "Rang Utsav — Bridal Lehengas",
+      "ctaLabel": "Shop Lehengas",
+      "ctaTo": "/category/lehenga"
+    },
+    {
+      "id": "kalakari",
+      "isArtwork": false,
+      "desktopImage": "https://asopalav.in/cdn/shop/files/PSKDHG1543_6.jpg?v=1791369737",
+      "mobileImage": "https://asopalav.in/cdn/shop/files/PSKDHG1543_6.jpg?v=1791369737",
+      "devanagari": "कलाकारी",
+      "subtitle": "TAILORED SALWAR & DRAPED SETS",
+      "note": "Refined embroidery and effortless movement for every evening",
+      "alt": "Kalakari — Tailored Sets",
+      "ctaLabel": "View Salwar Suits",
+      "ctaTo": "/category/salwar"
+    }
+  ],
+  "celebrations": [
+    { "num": "01", "key": "mehendi", "label": "Mehendi", "brideCat": "kurtis", "guestCat": "salwar" },
+    { "num": "02", "key": "sangeet", "label": "Sangeet", "brideCat": "salwar", "guestCat": "lehenga" },
+    { "num": "03", "key": "wedding", "label": "Wedding", "brideCat": "lehenga", "guestCat": "sarees" },
+    { "num": "04", "key": "reception", "label": "Reception", "brideCat": "sarees", "guestCat": "lehenga" }
+  ],
+  "faqs": [
+    {
+      "q": "How do I check the fit?",
+      "a": "Every garment page includes an interactive Size Guide with bust, waist, and hip measurements in inches. For custom bridal sizing or blouse alterations, book a complimentary video consultation with our Ahmedabad stylists."
+    },
+    {
+      "q": "When will my order arrive?",
+      "a": "Ready-to-ship pieces dispatch within 2–3 business days from our Ahmedabad flagship. Estimated delivery is ~3 days across Gujarat and ~6 days pan-India, with complimentary insured shipping above ₹5,000."
+    },
+    {
+      "q": "Can I preview an outfit on video call before buying?",
+      "a": "Yes! Visit our Video Call page to pick a convenient IST slot. Our senior stylists show weaves, borders, and exact colours under natural daylight on WhatsApp."
+    },
+    {
+      "q": "Do you offer GST tax invoices and easy exchanges?",
+      "a": "Every order automatically generates an official GST Tax Invoice sent straight to your email and saved in My Orders. Size exchanges are available within 7 days of delivery."
+    },
+    {
+      "q": "Are all products authentic handloom and designer crafted?",
+      "a": "Yes — founded in Ratanpole, Ahmedabad in 1968, every saree, lehenga, salwar suit, and kurti undergoes multi-stage atelier quality inspection before dispatch."
+    }
+  ],
+  "filters": {
+    "priceRanges": [
+      { "id": "under-3000", "label": "Under ₹3,000" },
+      { "id": "3000-5000", "label": "₹3,000 – ₹5,000" },
+      { "id": "5000-7000", "label": "₹5,000 – ₹7,000" },
+      { "id": "above-7000", "label": "Above ₹7,000" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "colours": [
+      { "name": "Beige", "hex": "#d8c3a5" },
+      { "name": "Black", "hex": "#1c1c1c" },
+      { "name": "Blue", "hex": "#264d91" },
+      { "name": "Gold", "hex": "#c29b4d" },
+      { "name": "Green", "hex": "#0d6e4c" },
+      { "name": "Grey", "hex": "#888c8d" },
+      { "name": "Maroon", "hex": "#6e1d26" },
+      { "name": "Off White", "hex": "#f4f0e8" },
+      { "name": "Orange", "hex": "#e07a24" },
+      { "name": "Peach", "hex": "#f2b8a0" },
+      { "name": "Pink", "hex": "#e38bb0" },
+      { "name": "Purple", "hex": "#754685" },
+      { "name": "Red", "hex": "#b5232c" },
+      { "name": "White", "hex": "#ffffff" },
+      { "name": "Yellow", "hex": "#e9c836" }
+    ],
+    "fabrics": ["Silk", "Cotton", "Georgette", "Linen", "Crepe", "Chinon", "Banarasi", "Patola", "Tissue"],
+    "works": [
+      "Bandhani",
+      "Bandhej",
+      "Embroidery",
+      "Handwork",
+      "Mirror Work",
+      "Paithani",
+      "Patola",
+      "Printed",
+      "Sequin",
+      "Thread",
+      "Woven",
+      "Zardosi",
+      "Zari"
+    ]
+  }
+}

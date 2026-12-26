@@ -1,0 +1,37 @@
+[
+  {
+    "code": "WELCOME10",
+    "discount": 10,
+    "type": "percentage",
+    "minAmount": 0,
+    "description": "10% off on your first order"
+  },
+  {
+    "code": "SAVE15",
+    "discount": 15,
+    "type": "percentage",
+    "minAmount": 3000,
+    "description": "15% off on orders above ₹3,000"
+  },
+  {
+    "code": "FLAT500",
+    "discount": 500,
+    "type": "fixed",
+    "minAmount": 5000,
+    "description": "₹500 off on orders above ₹5,000"
+  },
+  {
+    "code": "MEGA20",
+    "discount": 20,
+    "type": "percentage",
+    "minAmount": 7000,
+    "description": "20% off on orders above ₹7,000"
+  },
+  {
+    "code": "FESTIVE25",
+    "discount": 25,
+    "type": "percentage",
+    "minAmount": 10000,
+    "description": "25% off on orders above ₹10,000"
+  }
+]

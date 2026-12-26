@@ -1,0 +1,1065 @@
+{
+  "categories": {
+    "sarees": {
+      "title": "Sarees",
+      "products": [
+        {
+          "id": "s-adm-824728",
+          "title": "saree of banarasi",
+          "price": "Rs.1,999.00",
+          "image": "https://manyavar.scene7.com/is/image/manyavar/SB18842-422-WINE-5-501_04-02-2026-06-53:650x900?dpr=on,2.625",
+          "hoverImage": "https://manyavar.scene7.com/is/image/manyavar/SB18842-422-WINE-5-501_04-02-2026-06-53:650x900?dpr=on,2.625",
+          "images": [
+            "https://manyavar.scene7.com/is/image/manyavar/SB18842-422-WINE-5-501_04-02-2026-06-53:650x900?dpr=on,2.625",
+            "https://www.manyavar.com/en-in/saree/wine-extravaganza-banarasi-saree/UC151624.html"
+          ]
+        },
+        {
+          "id": "s-real-1",
+          "title": "Blue Silk Traditional Paithani Saree",
+          "price": "Rs.252,650.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGH2054-1.jpg?v=1777460952",
+          "hoverImage": "https://asopalav.in/cdn/shop/files/PSAGH2054_14053d40-938c-4a3d-96f0-35fd20c3ec67.jpg?v=1777460952",
+          "images": [
+            "https://asopalav.in/cdn/shop/files/PSAGH2054-1.jpg?v=1777460952",
+            "https://asopalav.in/cdn/shop/files/PSAGH2054_14053d40-938c-4a3d-96f0-35fd20c3ec67.jpg?v=1777460952",
+            "https://asopalav.in/cdn/shop/files/PSAGH2054_800x800_254e230c-9d86-42c4-84a1-e461f707b9d7.png?v=1768305645",
+            "https://asopalav.in/cdn/shop/files/PSAGH2054_800x800_aea1d039-f83f-4218-a4f4-8ea2da9bcb86.png?v=1768218171",
+            "https://asopalav.in/cdn/shop/files/PSAGH2054_bbd9809b-67f1-4c53-b985-6abc169d8e01.jpg?v=1768218171"
+          ]
+        },
+        {
+          "id": "s-real-2",
+          "title": "Maroon Georgette Bandhej Saree with Real Zari Kadva Weaving",
+          "price": "Rs.100.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGH2043_3648d3d4-0a96-46ce-8a3b-53b4969a7912.png?v=1764325798",
+          "hoverImage": "https://asopalav.in/cdn/shop/files/PSAGH2043_86cc784a-8b1c-45f1-8ea3-3bc12c07ca66.jpg?v=1764325798",
+          "images": [
+            "https://asopalav.in/cdn/shop/files/PSAGH2043_3648d3d4-0a96-46ce-8a3b-53b4969a7912.png?v=1764325798",
+            "https://asopalav.in/cdn/shop/files/PSAGH2043_86cc784a-8b1c-45f1-8ea3-3bc12c07ca66.jpg?v=1764325798"
+          ]
+        },
+        {
+          "id": "s-real-3",
+          "title": "Red Silk Traditional Paithani Woven Saree",
+          "price": "Rs.173,250.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGH2055_21186d4c-16a3-49ff-b615-a15505e8eea7.jpg?v=1777460952",
+          "hoverImage": "https://asopalav.in/cdn/shop/files/PSAGH2055-1.jpg?v=1777460952",
+          "images": [
+            "https://asopalav.in/cdn/shop/files/PSAGH2055_21186d4c-16a3-49ff-b615-a15505e8eea7.jpg?v=1777460952",
+            "https://asopalav.in/cdn/shop/files/PSAGH2055-1.jpg?v=1777460952",
+            "https://asopalav.in/cdn/shop/files/PSAGH2055_4c719f89-301e-4003-8b86-a4a3615c9865.jpg?v=1764330605"
+          ]
+        },
+        {
+          "id": "s-real-4",
+          "title": "Golden Tissue Designer Saree with Handworked Scallop Border",
+          "price": "Rs.149,940.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGH1942A_04bdafb1-8c2f-40f3-88cd-a7a1d5a2d349.png?v=1764316410",
+          "hoverImage": "https://asopalav.in/cdn/shop/files/PSAGH1942-1.jpg?v=1779174826",
+          "images": [
+            "https://asopalav.in/cdn/shop/files/PSAGH1942A_04bdafb1-8c2f-40f3-88cd-a7a1d5a2d349.png?v=1764316410",
+            "https://asopalav.in/cdn/shop/files/PSAGH1942-1.jpg?v=1779174826",
+            "https://asopalav.in/cdn/shop/files/PSAGH1942A_297ad6dd-381d-435a-aa00-008916ee9193.jpg?v=1764316410",
+            "https://asopalav.in/cdn/shop/files/PSAGH1942B_182a4f98-08bb-4678-850f-bf51615cbe27.jpg?v=1764316410",
+            "https://asopalav.in/cdn/shop/files/PSAGH1942C_d0825207-cf5f-4427-a8bf-3a5667737045.jpg?v=1764316410"
+          ]
+        },
+        {
+          "id": "s-1",
+          "title": "Maroon Cotton Gharchola Sarees",
+          "price": "Rs.2,500.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAEH3095-_5_1370x.jpg?v=1759134994"
+        },
+        {
+          "id": "s-2",
+          "title": "Olive Green Silk Saree",
+          "price": "Rs.2,750.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGH1997_651acf5a-71cf-443d-8452-7acd8960d3f5_1370x.jpg?v=1757057912"
+        },
+        {
+          "id": "s-3",
+          "title": "Onion Pink Modal Silk Saree",
+          "price": "Rs.3,000.00",
+          "image": "https://asopalav.in/cdn/shop/files/psafk1790b-purple-art-silk-traditional-woven-patola-saree_da128cc6-07ae-4678-856e-880256a1fd5e_1370x.webp?v=1753867260"
+        },
+        {
+          "id": "s-4",
+          "title": "Wine Purple Modal Silk Saree",
+          "price": "Rs.3,250.00",
+          "image": "https://asopalav.in/cdn/shop/files/psafk1782b-pink-satin-silk-zari-woven-saree_9f579f4a-e687-4d2a-8be9-054c7f9b09dc_1370x.webp?v=1753867301"
+        },
+        {
+          "id": "s-5",
+          "title": "Off White Cotton Saree",
+          "price": "Rs.3,500.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAFI1576B-Blue-Tussar-Art-Silk-Saree-with-Floral-Thread-Embroidery_59b72580-1e83-4440-950f-3a0de047d5d3_1370x.jpg?v=1753867231"
+        },
+        {
+          "id": "s-6",
+          "title": "Orange Banarasi Silk Saree",
+          "price": "Rs.3,750.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGI2141_97c1520c-e323-4b55-b6e8-d4da52341ec9_1370x.jpg?v=1758805573"
+        },
+        {
+          "id": "s-7",
+          "title": "Purple Art Silk Woven Saree",
+          "price": "Rs.4,000.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGI2132_c2f43b92-1d20-4320-a5bf-9c6da8c419c3_1370x.jpg?v=1758805460"
+        },
+        {
+          "id": "s-8",
+          "title": "Pink Satin Silk Zari Saree",
+          "price": "Rs.4,250.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGI2140_c311b004-b532-4337-938b-4b8198d85c1d_1370x.jpg?v=1758805571"
+        },
+        {
+          "id": "s-9",
+          "title": "Purple Georgette Bandhej Saree",
+          "price": "Rs.4,500.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGH1997_651acf5a-71cf-443d-8452-7acd8960d3f5_1370x.jpg?v=1757057912"
+        },
+        {
+          "id": "s-10",
+          "title": "Multi Colored Georgette Saree",
+          "price": "Rs.4,750.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGH1995_33139333-fbfe-4f20-850d-28ff00f0cdbc_1370x.jpg?v=1757058191"
+        },
+        {
+          "id": "s-11",
+          "title": "Rani Pink Dola Silk Saree",
+          "price": "Rs.5,000.00",
+          "image": "https://asopalav.in/cdn/shop/files/psafk1782b-pink-satin-silk-zari-woven-saree_9f579f4a-e687-4d2a-8be9-054c7f9b09dc_1370x.webp?v=1753867301"
+        },
+        {
+          "id": "s-12",
+          "title": "Maroon Cotton Saree",
+          "price": "Rs.5,250.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAFK1778B-Purple-Art-Silk-Woven-Saree_082d9dae-616a-42aa-b2ef-f2f19212bcea_1370x.jpg?v=1753867252"
+        },
+        {
+          "id": "s-13",
+          "title": "Blue Cotton Printed Saree",
+          "price": "Rs.5,500.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGH1950_2_7d2ff3cf-3785-4d75-b7a6-3f569aaffda8_1370x.jpg?v=1755598498"
+        },
+        {
+          "id": "s-14",
+          "title": "Mulberry Purple Satin Saree",
+          "price": "Rs.5,750.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGF1788A_a44458ce-7c30-4f1d-adb3-5dac95eb4e6e_1370x.jpg?v=1753867035"
+        },
+        {
+          "id": "s-15",
+          "title": "Purple Art Silk Patola Saree",
+          "price": "Rs.6,000.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGI2127_c10e67a7-4bdf-4138-9675-13b7e0d32cf8_1370x.jpg?v=1758805539"
+        },
+        {
+          "id": "s-16",
+          "title": "Off White Cotton Ready Saree",
+          "price": "Rs.6,250.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGD1466B-Maroon-Semi-Silk-Checks-Embroidered-and-Paisley-Motif-Traditonal-Gharchola-Saree_67704efb-a44b-4c90-b8d4-0777a867a6c0_1370x.jpg?v=1753867080"
+        },
+        {
+          "id": "s-17",
+          "title": "Red Crepe Silk Saree",
+          "price": "Rs.6,500.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGH1995_33139333-fbfe-4f20-850d-28ff00f0cdbc_1370x.jpg?v=1757058191"
+        },
+        {
+          "id": "s-18",
+          "title": "Navy Blue Georgette Saree",
+          "price": "Rs.6,750.00",
+          "image": "https://asopalav.in/cdn/shop/files/psafk1782b-pink-satin-silk-zari-woven-saree_9f579f4a-e687-4d2a-8be9-054c7f9b09dc_1370x.webp?v=1753867301"
+        },
+        {
+          "id": "s-19",
+          "title": "Red Banarasi Silk Saree",
+          "price": "Rs.7,000.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAFK1778B-Purple-Art-Silk-Woven-Saree_082d9dae-616a-42aa-b2ef-f2f19212bcea_1370x.jpg?v=1753867252"
+        },
+        {
+          "id": "s-20",
+          "title": "Red Traditional Cotton Saree",
+          "price": "Rs.7,250.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGH1950_2_7d2ff3cf-3785-4d75-b7a6-3f569aaffda8_1370x.jpg?v=1755598498"
+        },
+        {
+          "id": "s-21",
+          "title": "Green Silk Embroidered Saree",
+          "price": "Rs.7,500.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGF1786A_2c7dde31-463e-4ddd-a412-3568e2e812b2_1370x.jpg?v=1753867058"
+        },
+        {
+          "id": "s-22",
+          "title": "Peach Georgette Designer Saree",
+          "price": "Rs.7,750.00",
+          "image": "https://asopalav.in/cdn/shop/files/psagb1237b-off-white-lycra-ready-to-wear-saree-with-embellished-beaded-and-sequin-long-sleeve-crew-neck-blouse_e5317504-10a7-4bf8-a6c7-9d94312f030b_1370x.webp?v=1753867307"
+        },
+        {
+          "id": "s-23",
+          "title": "Yellow Cotton Saree",
+          "price": "Rs.8,000.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGH1997_651acf5a-71cf-443d-8452-7acd8960d3f5_1370x.jpg?v=1757057912"
+        },
+        {
+          "id": "s-24",
+          "title": "Teal Blue Banarasi Saree",
+          "price": "Rs.8,250.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSAGH1995_33139333-fbfe-4f20-850d-28ff00f0cdbc_1370x.jpg?v=1757058191"
+        }
+      ]
+    },
+    "salwar": {
+      "title": "Salwar Suits",
+      "products": [
+        {
+          "id": "sw-real-1",
+          "title": "Asymmetrical One-Shoulder Tunic Set in Grey Crepe Silk featuring Pink Tie-Dye Hem and Cutdana Zardosi",
+          "price": "Rs.22,540.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDHG1567_2.jpg?v=1791369738",
+          "hoverImage": "https://asopalav.in/cdn/shop/files/PSKDHG1567_1.jpg?v=1791369738",
+          "images": [
+            "https://asopalav.in/cdn/shop/files/PSKDHG1567_2.jpg?v=1791369738",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1567_1.jpg?v=1791369738",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1567_4.jpg?v=1791369738",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1567_5.jpg?v=1791369738",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1567_3.jpg?v=1791369740",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1567_6.jpg?v=1791369738",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1567_7.jpg?v=1791369739"
+          ]
+        },
+        {
+          "id": "sw-real-2",
+          "title": "Bottle Green Crepe Silk Pre-Draped Cowl Skirt Set with Hand-Embellished Bandhani Weave Jacket Blouse",
+          "price": "Rs.37,520.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDHG1543_6.jpg?v=1791369737",
+          "hoverImage": "https://asopalav.in/cdn/shop/files/PSKDHG1543_2.jpg?v=1791369736",
+          "images": [
+            "https://asopalav.in/cdn/shop/files/PSKDHG1543_6.jpg?v=1791369737",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1543_2.jpg?v=1791369736",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1543_1.jpg?v=1791369736",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1543_3.jpg?v=1791369737",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1543_4.jpg?v=1791369737"
+          ]
+        },
+        {
+          "id": "sw-real-3",
+          "title": "Oxblood Maroon Chinon Silk Draped Indo-Western Dress featuring Cutdana & Crystal Bodice",
+          "price": "Rs.37,520.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDHG1542_1.jpg?v=1791369734",
+          "hoverImage": "https://asopalav.in/cdn/shop/files/PSKDHG1542_5.jpg?v=1791369734",
+          "images": [
+            "https://asopalav.in/cdn/shop/files/PSKDHG1542_1.jpg?v=1791369734",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1542_5.jpg?v=1791369734",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1542_4.jpg?v=1791369734",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1542_2.jpg?v=1791369734",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1542_3.jpg?v=1791369734"
+          ]
+        },
+        {
+          "id": "sw-real-4",
+          "title": "Mustard Raw Silk Hand-Embellished Palazzo Suit",
+          "price": "Rs.20,020.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDHG1541_7.jpg?v=1791369732",
+          "hoverImage": "https://asopalav.in/cdn/shop/files/PSKDHG1541_3.jpg?v=1791369732",
+          "images": [
+            "https://asopalav.in/cdn/shop/files/PSKDHG1541_7.jpg?v=1791369732",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1541_3.jpg?v=1791369732",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1541_5.jpg?v=1791369732",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1541_2.jpg?v=1791369732",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1541_4.jpg?v=1791369733",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1541_1.jpg?v=1791369733",
+            "https://asopalav.in/cdn/shop/files/PSKDHG1541_6.jpg?v=1791369732"
+          ]
+        },
+        {
+          "id": "sw-1",
+          "title": "Pink Silk Crop Top Set",
+          "price": "Rs.2,200.00",
+          "image": "https://asopalav.in/cdn/shop/files/SKDGI1552_3_4d45369c-ad79-41d2-874c-311d042cf38a_1370x.jpg?v=1758110063"
+        },
+        {
+          "id": "sw-2",
+          "title": "Embroidered Anarkali Suit",
+          "price": "Rs.2,450.00",
+          "image": "https://asopalav.in/cdn/shop/files/SKDGI1550_2_3df3e7eb-956a-4af2-9ac5-e8a9ee42631c_1370x.jpg?v=1758110060"
+        },
+        {
+          "id": "sw-3",
+          "title": "Palazzo Suit Set",
+          "price": "Rs.2,700.00",
+          "image": "https://asopalav.in/cdn/shop/files/SKDGI1549_2_55c03421-f596-479d-8ade-17c0b92ad8d3_1370x.jpg?v=1758110059"
+        },
+        {
+          "id": "sw-4",
+          "title": "Designer Churidar Suit",
+          "price": "Rs.2,950.00",
+          "image": "https://asopalav.in/cdn/shop/files/SKDGI1548_3870e5b7-2ea6-491d-9bc8-ecf2776ce666_1370x.jpg?v=1758110057"
+        },
+        {
+          "id": "sw-5",
+          "title": "Georgette Salwar Kameez",
+          "price": "Rs.3,200.00",
+          "image": "https://asopalav.in/cdn/shop/files/SKDGI1547_1_41cdd5a2-b3a5-4015-b1f8-3080e9020d05_1370x.jpg?v=1758110056"
+        },
+        {
+          "id": "sw-6",
+          "title": "Cotton Printed Suit",
+          "price": "Rs.3,450.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGI1545_4_4c4ca5c3-0ad6-4ab0-a6e0-3af38c6d0eb0_1370x.jpg?v=1757576996"
+        },
+        {
+          "id": "sw-7",
+          "title": "Silk Straight Cut Suit",
+          "price": "Rs.3,700.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGI1546_2_db4462ef-1005-4369-92b2-31a95e7af5a3_1370x.jpg?v=1757576997"
+        },
+        {
+          "id": "sw-8",
+          "title": "Velvet Embroidered Suit",
+          "price": "Rs.3,950.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGI1544_2_6eff54d5-874a-4375-bd83-61809e7bef7f_1370x.jpg?v=1757576994"
+        },
+        {
+          "id": "sw-9",
+          "title": "Net Anarkali Dress",
+          "price": "Rs.4,200.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGH1529_7e11779f-715e-4516-9f9c-f0e02bbc05f1_1370x.jpg?v=1757486412"
+        },
+        {
+          "id": "sw-10",
+          "title": "Chanderi Silk Suit",
+          "price": "Rs.4,450.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGI1543_3_76bfebe3-fda5-4ff4-9a62-c15889a8fe5a_1370x.jpg?v=1757576993"
+        },
+        {
+          "id": "sw-11",
+          "title": "Bandhani Print Suit",
+          "price": "Rs.4,700.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGH1520-_3_0fb06117-e77b-47ac-9b21-9162a7eeae00_1370x.jpg?v=1757057876"
+        },
+        {
+          "id": "sw-12",
+          "title": "Mirror Work Suit Set",
+          "price": "Rs.4,950.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGH1528_0b4c693b-2122-40d7-a5da-01d0a98a67b3_1370x.jpg?v=1756557632"
+        },
+        {
+          "id": "sw-13",
+          "title": "Floral Printed Palazzo Set",
+          "price": "Rs.5,200.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGI1562_de718ced-e001-4e0b-aea4-ad84e5e4eead_1370x.jpg?v=1758805560"
+        },
+        {
+          "id": "sw-14",
+          "title": "Sequin Work Anarkali",
+          "price": "Rs.5,450.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGI1557_f5dbc108-f0e4-49d6-83a0-9f7d38cea2e3_1370x.jpg?v=1758805580"
+        },
+        {
+          "id": "sw-15",
+          "title": "Chiffon Suit Set",
+          "price": "Rs.5,700.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGI1558_5c53261b-c0c6-4758-a3e6-0589eb6649dd_1370x.jpg?v=1758805582"
+        },
+        {
+          "id": "sw-16",
+          "title": "Linen Embroidered Suit",
+          "price": "Rs.5,950.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGI1563_6f07fa36-81a2-4658-8adb-045cbe5e3ac5_1370x.jpg?v=1758805564"
+        },
+        {
+          "id": "sw-17",
+          "title": "Rayon Printed Kurti Set",
+          "price": "Rs.6,200.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGI1564_f7427531-96b8-4503-ac28-9c3bd92256a3_1370x.jpg?v=1758805306"
+        },
+        {
+          "id": "sw-18",
+          "title": "Silk Blend Suit",
+          "price": "Rs.6,450.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGI1562_de718ced-e001-4e0b-aea4-ad84e5e4eead_1370x.jpg?v=1758805560"
+        },
+        {
+          "id": "sw-19",
+          "title": "Cotton Silk Palazzo Suit",
+          "price": "Rs.6,700.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGI1557_f5dbc108-f0e4-49d6-83a0-9f7d38cea2e3_1370x.jpg?v=1758805580"
+        },
+        {
+          "id": "sw-20",
+          "title": "Designer Party Wear Suit",
+          "price": "Rs.6,950.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGI1558_5c53261b-c0c6-4758-a3e6-0589eb6649dd_1370x.jpg?v=1758805582"
+        },
+        {
+          "id": "sw-21",
+          "title": "Traditional Punjabi Suit",
+          "price": "Rs.7,200.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGI1563_6f07fa36-81a2-4658-8adb-045cbe5e3ac5_1370x.jpg?v=1758805564"
+        },
+        {
+          "id": "sw-22",
+          "title": "Modern Crop Top Suit",
+          "price": "Rs.7,450.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGI1564_f7427531-96b8-4503-ac28-9c3bd92256a3_1370x.jpg?v=1758805306"
+        },
+        {
+          "id": "sw-23",
+          "title": "Jacket Style Suit",
+          "price": "Rs.7,700.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGI1562_de718ced-e001-4e0b-aea4-ad84e5e4eead_1370x.jpg?v=1758805560"
+        },
+        {
+          "id": "sw-24",
+          "title": "Cape Palazzo Set",
+          "price": "Rs.7,950.00",
+          "image": "https://asopalav.in/cdn/shop/files/PSKDGI1557_f5dbc108-f0e4-49d6-83a0-9f7d38cea2e3_1370x.jpg?v=1758805580"
+        }
+      ]
+    },
+    "lehenga": {
+      "title": "Lehenga Choli",
+      "products": [
+        {
+          "id": "l-real-1",
+          "title": "Multi Colored Silk Traditional Patola Lehenga with Handwork",
+          "price": "Rs.89,950.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCHG1390_cf0d0905-f5d5-4666-9128-786c6180891a.jpg?v=1792667969",
+          "hoverImage": "https://asopalav.in/cdn/shop/files/PCCHG1390-1_d4a504ec-7c9b-4015-a584-a736e21bb8f0.jpg?v=1792667970",
+          "images": [
+            "https://asopalav.in/cdn/shop/files/PCCHG1390_cf0d0905-f5d5-4666-9128-786c6180891a.jpg?v=1792667969",
+            "https://asopalav.in/cdn/shop/files/PCCHG1390-1_d4a504ec-7c9b-4015-a584-a736e21bb8f0.jpg?v=1792667970",
+            "https://asopalav.in/cdn/shop/files/PCCHG1390-_14_d353e302-2ba9-4177-ab88-94390a520145.jpg?v=1785935324",
+            "https://asopalav.in/cdn/shop/files/PCCHG1390-_15_a6e764ee-1f07-4081-9dba-ed2503dfaa1d.jpg?v=1785935324",
+            "https://asopalav.in/cdn/shop/files/PCCHG1390-_5_fe5190e5-d077-4b43-a0e7-77b1814a63fc.jpg?v=1785935324",
+            "https://asopalav.in/cdn/shop/files/PCCHG1390-_11_b3a0c86d-fb53-4969-af9e-674e3ec8c235.jpg?v=1785935324",
+            "https://asopalav.in/cdn/shop/files/PCCHG1390-_17_91e1327f-9691-4dff-9b2e-e40c15c5838e.jpg?v=1785935323"
+          ]
+        },
+        {
+          "id": "l-real-2",
+          "title": "Black and Golden Banarasi Brocade Silk Crop Top Lehenga with Jacket",
+          "price": "Rs.41,580.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCHD1131_2_177a0aae-a8aa-4c3d-b84a-26e191a01bcd.jpg?v=1776944874",
+          "hoverImage": "https://asopalav.in/cdn/shop/files/PCCHD1131_3_ff5d6d31-42f3-40b5-aa1e-20dc306fdb4b.jpg?v=1776944875",
+          "images": [
+            "https://asopalav.in/cdn/shop/files/PCCHD1131_2_177a0aae-a8aa-4c3d-b84a-26e191a01bcd.jpg?v=1776944874",
+            "https://asopalav.in/cdn/shop/files/PCCHD1131_3_ff5d6d31-42f3-40b5-aa1e-20dc306fdb4b.jpg?v=1776944875",
+            "https://asopalav.in/cdn/shop/files/PCCHD1131_4_dc5de67b-202d-47bc-96ec-76316f151d45.jpg?v=1776944875",
+            "https://asopalav.in/cdn/shop/files/PCCHD1131_6_dfbb8d6c-3932-4ee9-8a87-b989e2e41217.jpg?v=1776944875",
+            "https://asopalav.in/cdn/shop/files/PCCHD1131_1_e3595eaf-006e-409e-94f4-f4aa0dba5c68.jpg?v=1776944875"
+          ]
+        },
+        {
+          "id": "l-real-3",
+          "title": "Wine Chinon Silk Draped Lehenga with Corset Blouse",
+          "price": "Rs.17,500.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCHG1389_18c2e6de-5ef7-4d3f-8a7b-ade7bbbab949.jpg?v=1785935293",
+          "hoverImage": "https://asopalav.in/cdn/shop/files/PCCHG1389-1_059af699-90e5-4815-9ebd-9a8164643a18.jpg?v=1785935293",
+          "images": [
+            "https://asopalav.in/cdn/shop/files/PCCHG1389_18c2e6de-5ef7-4d3f-8a7b-ade7bbbab949.jpg?v=1785935293",
+            "https://asopalav.in/cdn/shop/files/PCCHG1389-1_059af699-90e5-4815-9ebd-9a8164643a18.jpg?v=1785935293",
+            "https://asopalav.in/cdn/shop/files/PCCHG1389-_3_ed83da23-84af-4ea9-9975-3c4be69b65a2.jpg?v=1785935293",
+            "https://asopalav.in/cdn/shop/files/PCCHG1389-_5_6c32a5d5-349e-4de4-aa42-96118f290e3d.jpg?v=1785935293",
+            "https://asopalav.in/cdn/shop/files/PCCHG1389-_1_655381bd-1950-4cc6-9fab-73d7247f0713.jpg?v=1785935293"
+          ]
+        },
+        {
+          "id": "l-real-4",
+          "title": "Blue Silk Sequin Embroidered Lehenga Set",
+          "price": "Rs.48,860.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCHC1108_1.jpg?v=1775472278",
+          "hoverImage": "https://asopalav.in/cdn/shop/files/PCCHC1108_2.jpg?v=1775472280",
+          "images": [
+            "https://asopalav.in/cdn/shop/files/PCCHC1108_1.jpg?v=1775472278",
+            "https://asopalav.in/cdn/shop/files/PCCHC1108_2.jpg?v=1775472280",
+            "https://asopalav.in/cdn/shop/files/PCCHC1108_3.jpg?v=1775472281"
+          ]
+        },
+        {
+          "id": "l-1",
+          "title": "Multi Colored Silk Mirror Worked Lehenga",
+          "price": "Rs.3,500.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGI1601_2_c0e25fee-1e22-48da-9178-93ed05f04e37_1370x.jpg?v=1757159063"
+        },
+        {
+          "id": "l-2",
+          "title": "Multi Colored Silk Lehenga",
+          "price": "Rs.3,750.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGI1600_4_0244031c-32bf-4d20-a285-c232e6b5ee46_1370x.jpg?v=1757159061"
+        },
+        {
+          "id": "l-3",
+          "title": "Red Cotton Bridal Lehenga",
+          "price": "Rs.4,000.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGI1602_ae2af526-6c42-44ba-bbf9-4fd2ed534944_1370x.jpg?v=1757159064"
+        },
+        {
+          "id": "l-4",
+          "title": "Navy Blue Designer Lehenga",
+          "price": "Rs.4,250.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGI1598_3_d0b74ac7-12d2-425b-a04f-e556588012dc_1370x.jpg?v=1757159059"
+        },
+        {
+          "id": "l-5",
+          "title": "Maroon Cotton Lehenga",
+          "price": "Rs.4,500.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGI1597_1_3d6a7915-5560-4554-b549-b65a5a24ad8b_1370x.jpg?v=1757159057"
+        },
+        {
+          "id": "l-6",
+          "title": "Peach Georgette Lehenga",
+          "price": "Rs.4,750.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGH1546_3_7152993f-97eb-437e-90f8-2a259167c9d7_1370x.jpg?v=1757057874"
+        },
+        {
+          "id": "l-7",
+          "title": "Green Silk Embroidered Lehenga",
+          "price": "Rs.5,000.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGH1543_2_6c294ec0-8e51-408c-99b9-73df7ef14be5_1370x.jpg?v=1757057868"
+        },
+        {
+          "id": "l-8",
+          "title": "Purple Cotton Net Lehenga",
+          "price": "Rs.5,250.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGH1544_1_2d1f44f4-850c-46e2-b8b4-e0b88d3a934f_1370x.jpg?v=1757057871"
+        },
+        {
+          "id": "l-9",
+          "title": "Gold Zari Work Lehenga",
+          "price": "Rs.5,500.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGH1542_3_44aaf7c4-17f2-40d8-90a3-26f7e6188d7e_1370x.jpg?v=1757057867"
+        },
+        {
+          "id": "l-10",
+          "title": "Pink Cotton Sequin Lehenga",
+          "price": "Rs.5,750.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGH1541_2_0804e4aa-99ab-465b-a1c5-f190b9495d78_1370x.jpg?v=1757057864"
+        },
+        {
+          "id": "l-11",
+          "title": "Cream Banarasi Lehenga",
+          "price": "Rs.6,000.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGH1540_2_6d25d221-a2fc-409a-99a0-cdde7f420224_1370x.jpg?v=1757057863"
+        },
+        {
+          "id": "l-12",
+          "title": "Orange Traditional Cotton Lehenga",
+          "price": "Rs.6,250.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGH1538_2_4bd3872b-ab69-41bf-9410-2f218341de46_1370x.jpg?v=1757057859"
+        },
+        {
+          "id": "l-13",
+          "title": "Teal Blue Silk Lehenga",
+          "price": "Rs.6,500.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGH1537_2_7cbb8551-180a-4ed7-b073-bed426bed948_1370x.jpg?v=1757057858"
+        },
+        {
+          "id": "l-14",
+          "title": "Wine Velvet Border Lehenga",
+          "price": "Rs.6,750.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGH1536-_2_8e07079e-7cc5-47ed-b61d-6b1ab0685397_1370x.jpg?v=1757057856"
+        },
+        {
+          "id": "l-15",
+          "title": "Yellow Cotton Lehenga",
+          "price": "Rs.7,000.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGH1466A_1_324ab340-a965-49d9-a519-d99248424c41_1370x.jpg?v=1755598516"
+        },
+        {
+          "id": "l-16",
+          "title": "Mint Green Designer Lehenga",
+          "price": "Rs.7,250.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGH1465A_1_25af3e84-4799-4855-a5fb-3672b9bd189e_1370x.jpg?v=1755598514"
+        },
+        {
+          "id": "l-17",
+          "title": "Coral Pink Party Lehenga",
+          "price": "Rs.7,500.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGF1341B_53f75c9b-4854-4560-93c9-3960c0e3de0f_1370x.jpg?v=1753867002"
+        },
+        {
+          "id": "l-18",
+          "title": "Royal Blue Cotton Lehenga",
+          "price": "Rs.7,750.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGI1638_e4860471-df08-4795-9f8c-8df75812487e_1370x.jpg?v=1758805320"
+        },
+        {
+          "id": "l-19",
+          "title": "Magenta Embroidered Lehenga",
+          "price": "Rs.8,000.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGI1621_6_c2d9942b-77d5-45e1-8030-ce52a244e536_1370x.jpg?v=1757577007"
+        },
+        {
+          "id": "l-20",
+          "title": "Ivory Bridal Lehenga",
+          "price": "Rs.8,250.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGI1633_0dc710a0-ad2d-4301-b34e-82506304ee1a_1370x.jpg?v=1758805600"
+        },
+        {
+          "id": "l-21",
+          "title": "Rust Orange Cotton Lehenga",
+          "price": "Rs.8,500.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGI1642_8a8f12a1-7ea1-408e-b4de-22b1c150a3ba_1370x.jpg?v=1758805328"
+        },
+        {
+          "id": "l-22",
+          "title": "Turquoise Silk Lehenga",
+          "price": "Rs.8,750.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGI1620_3_561435c2-b5cf-4b2a-9c53-db2d4325e215_1370x.jpg?v=1757577005"
+        },
+        {
+          "id": "l-23",
+          "title": "Burgundy Velvet Lehenga",
+          "price": "Rs.9,000.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGI1638_e4860471-df08-4795-9f8c-8df75812487e_1370x.jpg?v=1758805320"
+        },
+        {
+          "id": "l-24",
+          "title": "Champagne Gold Lehenga",
+          "price": "Rs.9,250.00",
+          "image": "https://asopalav.in/cdn/shop/files/PCCGI1621_6_c2d9942b-77d5-45e1-8030-ce52a244e536_1370x.jpg?v=1757577007"
+        }
+      ]
+    },
+    "kurtis": {
+      "title": "Kurtis",
+      "products": [
+        {
+          "id": "k-real-1",
+          "title": "Blue Silk Floral Printed High and Low Top with Pocket",
+          "price": "Rs.5,694.00",
+          "image": "https://asopalav.in/cdn/shop/files/PKRTFJ1560.jpg?v=1779109893",
+          "hoverImage": "https://asopalav.in/cdn/shop/files/PKRTFJ1560_1.jpg?v=1779109893",
+          "images": [
+            "https://asopalav.in/cdn/shop/files/PKRTFJ1560.jpg?v=1779109893",
+            "https://asopalav.in/cdn/shop/files/PKRTFJ1560_1.jpg?v=1779109893",
+            "https://asopalav.in/cdn/shop/files/pkrtfj1560a-blue-silk-floral-printed-high-and-low-top-with-pocket_511ea8cb-9809-4475-9c33-db14e25bb2c9.webp?v=1753867344",
+            "https://asopalav.in/cdn/shop/files/pkrtfj1560b-blue-silk-floral-printed-high-and-low-top-with-pocket_f2a473eb-6a9b-46c4-b2e0-d9993ff84baf.webp?v=1753867344",
+            "https://asopalav.in/cdn/shop/files/pkrtfj1560c-blue-silk-floral-printed-high-and-low-top-with-pocket_965286c6-d476-43f2-a5e5-66bf443dd750.webp?v=1753867344"
+          ]
+        },
+        {
+          "id": "k-real-2",
+          "title": "Red Crepe Silk Printed Kaftan Style Tunic",
+          "price": "Rs.6,230.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtgd1482a-red-crepe-silk-printed-kaftan-style-tunic_752170c9-8440-44bc-997b-6b152b12f199.webp?v=1753867331",
+          "hoverImage": "https://asopalav.in/cdn/shop/files/pkrtgd1482d-red-crepe-silk-printed-kaftan-style-tunic.webp?v=1747315976",
+          "images": [
+            "https://asopalav.in/cdn/shop/files/pkrtgd1482a-red-crepe-silk-printed-kaftan-style-tunic_752170c9-8440-44bc-997b-6b152b12f199.webp?v=1753867331",
+            "https://asopalav.in/cdn/shop/files/pkrtgd1482d-red-crepe-silk-printed-kaftan-style-tunic.webp?v=1747315976",
+            "https://asopalav.in/cdn/shop/files/pkrtgd1482b-red-crepe-silk-printed-kaftan-style-tunic_1ef40797-9b51-487c-a789-2104f4800641.webp?v=1753867331",
+            "https://asopalav.in/cdn/shop/files/pkrtgd1482c-red-crepe-silk-printed-kaftan-style-tunic_688e1465-81ac-4cac-bedc-47923208cec8.webp?v=1753867331"
+          ]
+        },
+        {
+          "id": "k-real-3",
+          "title": "Yellow Silk Intricate Thread Embroidery Kaftan Style Top",
+          "price": "Rs.7,123.00",
+          "image": "https://asopalav.in/cdn/shop/files/PKRTFJ1555.jpg?v=1779109807",
+          "hoverImage": "https://asopalav.in/cdn/shop/files/PKRTFJ1555_1.jpg?v=1779109807",
+          "images": [
+            "https://asopalav.in/cdn/shop/files/PKRTFJ1555.jpg?v=1779109807",
+            "https://asopalav.in/cdn/shop/files/PKRTFJ1555_1.jpg?v=1779109807",
+            "https://asopalav.in/cdn/shop/files/pkrtfj1555a-yellow-silk-intricate-thread-embroidery-kaftan-style-top_3d52f918-c0c4-4881-ae0c-760d8ff35588.webp?v=1753867348",
+            "https://asopalav.in/cdn/shop/files/pkrtfj1555b-yellow-silk-intricate-thread-embroidery-kaftan-style-top_0fabbe78-dd30-4943-b1e8-1f4d552e4a39.webp?v=1753867348",
+            "https://asopalav.in/cdn/shop/files/pkrtfj1555c-yellow-silk-intricate-thread-embroidery-kaftan-style-top_dd05af54-241e-4a5c-b200-21b5d38ba34b.webp?v=1753867348"
+          ]
+        },
+        {
+          "id": "k-real-4",
+          "title": "Pearl White Silk Intricate Thread Embroidery Kaftan Style Top",
+          "price": "Rs.7,123.00",
+          "image": "https://asopalav.in/cdn/shop/files/PKRTFJ1554.jpg?v=1779109739",
+          "hoverImage": "https://asopalav.in/cdn/shop/files/PKRTFJ1554_1.jpg?v=1779109739",
+          "images": [
+            "https://asopalav.in/cdn/shop/files/PKRTFJ1554.jpg?v=1779109739",
+            "https://asopalav.in/cdn/shop/files/PKRTFJ1554_1.jpg?v=1779109739",
+            "https://asopalav.in/cdn/shop/files/pkrtfj1554a-pearl-white-silk-intricate-thread-embroidery-kaftan-style-top_13035dfa-6930-45d1-a236-e787eaf7bbf4.webp?v=1753867349",
+            "https://asopalav.in/cdn/shop/files/pkrtfj1554b-pearl-white-silk-intricate-thread-embroidery-kaftan-style-top_cf97a37d-db7e-4176-81ed-7d0ebd6daa7b.webp?v=1753867349",
+            "https://asopalav.in/cdn/shop/files/pkrtfj1554c-pearl-white-silk-intricate-thread-embroidery-kaftan-style-top_8b382513-5858-4aeb-a441-02f37b63bc68.webp?v=1753867349"
+          ]
+        },
+        {
+          "id": "k-1",
+          "title": "Pink Kaftan Style Tunic",
+          "price": "Rs.1,500.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtgd1495b-off-white-linen-embroidered-assymetric-dress-with-jacket_1c8a3e00-9d49-445d-8b9a-e88ca148bc53_1370x.webp?v=1753867319"
+        },
+        {
+          "id": "k-2",
+          "title": "Navy Blue Linen Co-Ord",
+          "price": "Rs.1,700.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtgd1494b-mustard-crepe-silk-floral-printed-kurti_9e469725-1d06-4f09-b1b6-d74f2df1af3d_1370x.webp?v=1753867321"
+        },
+        {
+          "id": "k-3",
+          "title": "Multi Colored Printed Kaftan",
+          "price": "Rs.1,900.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtgd1496c-off-white-cotton-thread-embroidered-tunic-top_f170ea4d-05cc-4dde-b71d-d51e3970214c_1370x.webp?v=1753867318"
+        },
+        {
+          "id": "k-4",
+          "title": "Grey Embroidered Co-Ord Set",
+          "price": "Rs.2,100.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtgd1491b-green-crepe-silk-printed-shirt-style-kurti_8dfe97bd-a3be-49ca-99b7-f00306603128_1370x.webp?v=1753867324"
+        },
+        {
+          "id": "k-5",
+          "title": "Yellow Cotton Kurti",
+          "price": "Rs.2,300.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtgd1493b-mustard-crepe-silk-printed-kurti_1664143e-bb61-4337-a9e4-9e33c818b044_1370x.webp?v=1753867322"
+        },
+        {
+          "id": "k-6",
+          "title": "White Chikankari Kurti",
+          "price": "Rs.2,500.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtgd1487b-off-white-silk-mirror-embroidered-kurti-palazzo-set_447fae96-c48e-45c0-845a-60d627f2542c_1370x.webp?v=1753867327"
+        },
+        {
+          "id": "k-7",
+          "title": "Blue Floral Print Kurti",
+          "price": "Rs.2,700.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtgd1481b-purple-crepe-silk-floral-embroidered-high-and-low-tunic-top_a7b106fb-8691-46de-82b0-4b7df143557e_1370x.webp?v=1753867333"
+        },
+        {
+          "id": "k-8",
+          "title": "Green Straight Kurti",
+          "price": "Rs.2,900.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtgd1482b-red-crepe-silk-printed-kaftan-style-tunic_1ef40797-9b51-487c-a789-2104f4800641_1370x.webp?v=1753867331"
+        },
+        {
+          "id": "k-9",
+          "title": "Peach A-Line Kurti",
+          "price": "Rs.3,100.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtfj1567b-black-silk-floral-digital-print-kaftan-style-top_023e26c6-0cdf-49ef-8cca-f70d418d6e59_1370x.webp?v=1753867336"
+        },
+        {
+          "id": "k-10",
+          "title": "Purple Anarkali Kurti",
+          "price": "Rs.3,300.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtfj1555b-yellow-silk-intricate-thread-embroidery-kaftan-style-top_0fabbe78-dd30-4943-b1e8-1f4d552e4a39_1370x.webp?v=1753867348"
+        },
+        {
+          "id": "k-11",
+          "title": "Red Embroidered Kurti",
+          "price": "Rs.3,500.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtfj1554b-pearl-white-silk-intricate-thread-embroidery-kaftan-style-top_cf97a37d-db7e-4176-81ed-7d0ebd6daa7b_1370x.webp?v=1753867349"
+        },
+        {
+          "id": "k-12",
+          "title": "Black Designer Kurti",
+          "price": "Rs.3,700.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtfj1560b-blue-silk-floral-printed-high-and-low-top-with-pocket_f2a473eb-6a9b-46c4-b2e0-d9993ff84baf_1370x.webp?v=1753867344"
+        },
+        {
+          "id": "k-13",
+          "title": "Maroon Cotton Kurti",
+          "price": "Rs.3,900.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtfi1525b-lilac-linen-floral-patch-work-dress_0e6a9b91-3aeb-4536-97c6-7ebe426a3b10_1370x.webp?v=1753867364"
+        },
+        {
+          "id": "k-14",
+          "title": "Teal Printed Kurti",
+          "price": "Rs.4,100.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtfj1553b-light-pink-silk-intricate-thread-embroidery-kaftan-style-top_9554fed7-1a11-47d5-9af1-1f9eda5f3518_1370x.webp?v=1753867350"
+        },
+        {
+          "id": "k-15",
+          "title": "Orange Casual Kurti",
+          "price": "Rs.4,300.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtfi1524b-oyster-beige-linen-floral-printed-dress_88fd4fe2-8f30-49e6-98d3-a12fd639de47_1370x.webp?v=1753867365"
+        },
+        {
+          "id": "k-16",
+          "title": "Beige Linen Kurti",
+          "price": "Rs.4,500.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtfi1522b-rust-orange-linen-round-color-dress_510eede6-20a3-4bca-b50f-1bc164f83b53_1370x.webp?v=1753867369"
+        },
+        {
+          "id": "k-17",
+          "title": "Mint Green Kurti",
+          "price": "Rs.4,700.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtgd1499b-off-white-cotton-co-ord-set-with-checks-jacket_95c9fdc6-c019-4253-8df7-83c2999fe9f2_1370x.webp?v=1753867315"
+        },
+        {
+          "id": "k-18",
+          "title": "Coral Pink Kurti",
+          "price": "Rs.4,900.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtgd1488b-purple-jatan-cotton-embroidered-co-ord-set_b6a9f1f6-ddf1-4fce-bdb1-75fa07adb582_1370x.webp?v=1753867326"
+        },
+        {
+          "id": "k-19",
+          "title": "Brown Rayon Kurti",
+          "price": "Rs.5,100.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtfi1533b-oyster-beige-linen-co-ord-set-with-lotus-embroidery-on-sleeves_bf19a259-a385-4c1a-bfc0-8dd2e72e3887_1370x.webp?v=1753867356"
+        },
+        {
+          "id": "k-20",
+          "title": "Mustard Yellow Kurti",
+          "price": "Rs.5,300.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtfi1532b-navy-blue-linen-co-ord-set-with-pocket_db47a06f-18fe-4a23-aa4a-abb9329a8ab4_1370x.webp?v=1753867356"
+        },
+        {
+          "id": "k-21",
+          "title": "Lavender Rayon Kurti",
+          "price": "Rs.5,500.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtfi1526b-pearl-white-linen-floral-printed-co-ord-set-with-pocket_7eb1f356-6908-4249-b2b1-d638e1792c61_1370x.webp?v=1753867363"
+        },
+        {
+          "id": "k-22",
+          "title": "Olive Green Kurti",
+          "price": "Rs.5,700.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtfi1527b-yellow-linen-floral-printed-co-ord-set_a49242ab-33f4-464e-b645-6734354a57e8_1370x.webp?v=1753867361"
+        },
+        {
+          "id": "k-23",
+          "title": "Sky Blue Rayon Kurti",
+          "price": "Rs.5,900.00",
+          "image": "https://asopalav.in/cdn/shop/files/pkrtgd1563b-pink-crepe-silk-floral-print-kaftan-style-tunic_6f13fecb-200c-42d4-b867-030038adde59_1370x.webp?v=1753867308"
+        },
+        {
+          "id": "k-24",
+          "title": "Cream Embroidered Kurti",
+          "price": "Rs.6,100.00",
+          "image": "https://asopalav.in/cdn/shop/files/PKRTGF1671B-Grey-Linen-Embroidered-Co-Ord-Set_31e5771c-6ab9-4ca5-84ff-9de568d41a5a_1370x.jpg?v=1753867076"
+        }
+      ]
+    }
+  },
+  "featuredProducts": {
+    "sarees": [
+      {
+        "id": "s-real-1",
+        "title": "Blue Silk Traditional Paithani Saree",
+        "price": "Rs.252,650.00",
+        "image": "https://asopalav.in/cdn/shop/files/PSAGH2054-1.jpg?v=1777460952",
+        "hoverImage": "https://asopalav.in/cdn/shop/files/PSAGH2054_14053d40-938c-4a3d-96f0-35fd20c3ec67.jpg?v=1777460952",
+        "images": [
+          "https://asopalav.in/cdn/shop/files/PSAGH2054-1.jpg?v=1777460952",
+          "https://asopalav.in/cdn/shop/files/PSAGH2054_14053d40-938c-4a3d-96f0-35fd20c3ec67.jpg?v=1777460952",
+          "https://asopalav.in/cdn/shop/files/PSAGH2054_800x800_254e230c-9d86-42c4-84a1-e461f707b9d7.png?v=1768305645",
+          "https://asopalav.in/cdn/shop/files/PSAGH2054_800x800_aea1d039-f83f-4218-a4f4-8ea2da9bcb86.png?v=1768218171",
+          "https://asopalav.in/cdn/shop/files/PSAGH2054_bbd9809b-67f1-4c53-b985-6abc169d8e01.jpg?v=1768218171"
+        ]
+      },
+      {
+        "id": "s-real-2",
+        "title": "Maroon Georgette Bandhej Saree with Real Zari Kadva Weaving",
+        "price": "Rs.100.00",
+        "image": "https://asopalav.in/cdn/shop/files/PSAGH2043_3648d3d4-0a96-46ce-8a3b-53b4969a7912.png?v=1764325798",
+        "hoverImage": "https://asopalav.in/cdn/shop/files/PSAGH2043_86cc784a-8b1c-45f1-8ea3-3bc12c07ca66.jpg?v=1764325798",
+        "images": [
+          "https://asopalav.in/cdn/shop/files/PSAGH2043_3648d3d4-0a96-46ce-8a3b-53b4969a7912.png?v=1764325798",
+          "https://asopalav.in/cdn/shop/files/PSAGH2043_86cc784a-8b1c-45f1-8ea3-3bc12c07ca66.jpg?v=1764325798"
+        ]
+      },
+      {
+        "id": "s-real-3",
+        "title": "Red Silk Traditional Paithani Woven Saree",
+        "price": "Rs.173,250.00",
+        "image": "https://asopalav.in/cdn/shop/files/PSAGH2055_21186d4c-16a3-49ff-b615-a15505e8eea7.jpg?v=1777460952",
+        "hoverImage": "https://asopalav.in/cdn/shop/files/PSAGH2055-1.jpg?v=1777460952",
+        "images": [
+          "https://asopalav.in/cdn/shop/files/PSAGH2055_21186d4c-16a3-49ff-b615-a15505e8eea7.jpg?v=1777460952",
+          "https://asopalav.in/cdn/shop/files/PSAGH2055-1.jpg?v=1777460952",
+          "https://asopalav.in/cdn/shop/files/PSAGH2055_4c719f89-301e-4003-8b86-a4a3615c9865.jpg?v=1764330605"
+        ]
+      },
+      {
+        "id": "s-real-4",
+        "title": "Golden Tissue Designer Saree with Handworked Scallop Border",
+        "price": "Rs.149,940.00",
+        "image": "https://asopalav.in/cdn/shop/files/PSAGH1942A_04bdafb1-8c2f-40f3-88cd-a7a1d5a2d349.png?v=1764316410",
+        "hoverImage": "https://asopalav.in/cdn/shop/files/PSAGH1942-1.jpg?v=1779174826",
+        "images": [
+          "https://asopalav.in/cdn/shop/files/PSAGH1942A_04bdafb1-8c2f-40f3-88cd-a7a1d5a2d349.png?v=1764316410",
+          "https://asopalav.in/cdn/shop/files/PSAGH1942-1.jpg?v=1779174826",
+          "https://asopalav.in/cdn/shop/files/PSAGH1942A_297ad6dd-381d-435a-aa00-008916ee9193.jpg?v=1764316410",
+          "https://asopalav.in/cdn/shop/files/PSAGH1942B_182a4f98-08bb-4678-850f-bf51615cbe27.jpg?v=1764316410",
+          "https://asopalav.in/cdn/shop/files/PSAGH1942C_d0825207-cf5f-4427-a8bf-3a5667737045.jpg?v=1764316410"
+        ]
+      }
+    ],
+    "salwar": [
+      {
+        "id": "sw-real-1",
+        "title": "Asymmetrical One-Shoulder Tunic Set in Grey Crepe Silk featuring Pink Tie-Dye Hem and Cutdana Zardosi",
+        "price": "Rs.22,540.00",
+        "image": "https://asopalav.in/cdn/shop/files/PSKDHG1567_2.jpg?v=1791369738",
+        "hoverImage": "https://asopalav.in/cdn/shop/files/PSKDHG1567_1.jpg?v=1791369738",
+        "images": [
+          "https://asopalav.in/cdn/shop/files/PSKDHG1567_2.jpg?v=1791369738",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1567_1.jpg?v=1791369738",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1567_4.jpg?v=1791369738",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1567_5.jpg?v=1791369738",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1567_3.jpg?v=1791369740",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1567_6.jpg?v=1791369738",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1567_7.jpg?v=1791369739"
+        ]
+      },
+      {
+        "id": "sw-real-2",
+        "title": "Bottle Green Crepe Silk Pre-Draped Cowl Skirt Set with Hand-Embellished Bandhani Weave Jacket Blouse",
+        "price": "Rs.37,520.00",
+        "image": "https://asopalav.in/cdn/shop/files/PSKDHG1543_6.jpg?v=1791369737",
+        "hoverImage": "https://asopalav.in/cdn/shop/files/PSKDHG1543_2.jpg?v=1791369736",
+        "images": [
+          "https://asopalav.in/cdn/shop/files/PSKDHG1543_6.jpg?v=1791369737",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1543_2.jpg?v=1791369736",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1543_1.jpg?v=1791369736",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1543_3.jpg?v=1791369737",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1543_4.jpg?v=1791369737"
+        ]
+      },
+      {
+        "id": "sw-real-3",
+        "title": "Oxblood Maroon Chinon Silk Draped Indo-Western Dress featuring Cutdana & Crystal Bodice",
+        "price": "Rs.37,520.00",
+        "image": "https://asopalav.in/cdn/shop/files/PSKDHG1542_1.jpg?v=1791369734",
+        "hoverImage": "https://asopalav.in/cdn/shop/files/PSKDHG1542_5.jpg?v=1791369734",
+        "images": [
+          "https://asopalav.in/cdn/shop/files/PSKDHG1542_1.jpg?v=1791369734",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1542_5.jpg?v=1791369734",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1542_4.jpg?v=1791369734",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1542_2.jpg?v=1791369734",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1542_3.jpg?v=1791369734"
+        ]
+      },
+      {
+        "id": "sw-real-4",
+        "title": "Mustard Raw Silk Hand-Embellished Palazzo Suit",
+        "price": "Rs.20,020.00",
+        "image": "https://asopalav.in/cdn/shop/files/PSKDHG1541_7.jpg?v=1791369732",
+        "hoverImage": "https://asopalav.in/cdn/shop/files/PSKDHG1541_3.jpg?v=1791369732",
+        "images": [
+          "https://asopalav.in/cdn/shop/files/PSKDHG1541_7.jpg?v=1791369732",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1541_3.jpg?v=1791369732",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1541_5.jpg?v=1791369732",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1541_2.jpg?v=1791369732",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1541_4.jpg?v=1791369733",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1541_1.jpg?v=1791369733",
+          "https://asopalav.in/cdn/shop/files/PSKDHG1541_6.jpg?v=1791369732"
+        ]
+      }
+    ],
+    "lehenga": [
+      {
+        "id": "l-real-1",
+        "title": "Multi Colored Silk Traditional Patola Lehenga with Handwork",
+        "price": "Rs.89,950.00",
+        "image": "https://asopalav.in/cdn/shop/files/PCCHG1390_cf0d0905-f5d5-4666-9128-786c6180891a.jpg?v=1792667969",
+        "hoverImage": "https://asopalav.in/cdn/shop/files/PCCHG1390-1_d4a504ec-7c9b-4015-a584-a736e21bb8f0.jpg?v=1792667970",
+        "images": [
+          "https://asopalav.in/cdn/shop/files/PCCHG1390_cf0d0905-f5d5-4666-9128-786c6180891a.jpg?v=1792667969",
+          "https://asopalav.in/cdn/shop/files/PCCHG1390-1_d4a504ec-7c9b-4015-a584-a736e21bb8f0.jpg?v=1792667970",
+          "https://asopalav.in/cdn/shop/files/PCCHG1390-_14_d353e302-2ba9-4177-ab88-94390a520145.jpg?v=1785935324",
+          "https://asopalav.in/cdn/shop/files/PCCHG1390-_15_a6e764ee-1f07-4081-9dba-ed2503dfaa1d.jpg?v=1785935324",
+          "https://asopalav.in/cdn/shop/files/PCCHG1390-_5_fe5190e5-d077-4b43-a0e7-77b1814a63fc.jpg?v=1785935324",
+          "https://asopalav.in/cdn/shop/files/PCCHG1390-_11_b3a0c86d-fb53-4969-af9e-674e3ec8c235.jpg?v=1785935324",
+          "https://asopalav.in/cdn/shop/files/PCCHG1390-_17_91e1327f-9691-4dff-9b2e-e40c15c5838e.jpg?v=1785935323"
+        ]
+      },
+      {
+        "id": "l-real-2",
+        "title": "Black and Golden Banarasi Brocade Silk Crop Top Lehenga with Jacket",
+        "price": "Rs.41,580.00",
+        "image": "https://asopalav.in/cdn/shop/files/PCCHD1131_2_177a0aae-a8aa-4c3d-b84a-26e191a01bcd.jpg?v=1776944874",
+        "hoverImage": "https://asopalav.in/cdn/shop/files/PCCHD1131_3_ff5d6d31-42f3-40b5-aa1e-20dc306fdb4b.jpg?v=1776944875",
+        "images": [
+          "https://asopalav.in/cdn/shop/files/PCCHD1131_2_177a0aae-a8aa-4c3d-b84a-26e191a01bcd.jpg?v=1776944874",
+          "https://asopalav.in/cdn/shop/files/PCCHD1131_3_ff5d6d31-42f3-40b5-aa1e-20dc306fdb4b.jpg?v=1776944875",
+          "https://asopalav.in/cdn/shop/files/PCCHD1131_4_dc5de67b-202d-47bc-96ec-76316f151d45.jpg?v=1776944875",
+          "https://asopalav.in/cdn/shop/files/PCCHD1131_6_dfbb8d6c-3932-4ee9-8a87-b989e2e41217.jpg?v=1776944875",
+          "https://asopalav.in/cdn/shop/files/PCCHD1131_1_e3595eaf-006e-409e-94f4-f4aa0dba5c68.jpg?v=1776944875"
+        ]
+      },
+      {
+        "id": "l-real-3",
+        "title": "Wine Chinon Silk Draped Lehenga with Corset Blouse",
+        "price": "Rs.17,500.00",
+        "image": "https://asopalav.in/cdn/shop/files/PCCHG1389_18c2e6de-5ef7-4d3f-8a7b-ade7bbbab949.jpg?v=1785935293",
+        "hoverImage": "https://asopalav.in/cdn/shop/files/PCCHG1389-1_059af699-90e5-4815-9ebd-9a8164643a18.jpg?v=1785935293",
+        "images": [
+          "https://asopalav.in/cdn/shop/files/PCCHG1389_18c2e6de-5ef7-4d3f-8a7b-ade7bbbab949.jpg?v=1785935293",
+          "https://asopalav.in/cdn/shop/files/PCCHG1389-1_059af699-90e5-4815-9ebd-9a8164643a18.jpg?v=1785935293",
+          "https://asopalav.in/cdn/shop/files/PCCHG1389-_3_ed83da23-84af-4ea9-9975-3c4be69b65a2.jpg?v=1785935293",
+          "https://asopalav.in/cdn/shop/files/PCCHG1389-_5_6c32a5d5-349e-4de4-aa42-96118f290e3d.jpg?v=1785935293",
+          "https://asopalav.in/cdn/shop/files/PCCHG1389-_1_655381bd-1950-4cc6-9fab-73d7247f0713.jpg?v=1785935293"
+        ]
+      },
+      {
+        "id": "l-real-4",
+        "title": "Blue Silk Sequin Embroidered Lehenga Set",
+        "price": "Rs.48,860.00",
+        "image": "https://asopalav.in/cdn/shop/files/PCCHC1108_1.jpg?v=1775472278",
+        "hoverImage": "https://asopalav.in/cdn/shop/files/PCCHC1108_2.jpg?v=1775472280",
+        "images": [
+          "https://asopalav.in/cdn/shop/files/PCCHC1108_1.jpg?v=1775472278",
+          "https://asopalav.in/cdn/shop/files/PCCHC1108_2.jpg?v=1775472280",
+          "https://asopalav.in/cdn/shop/files/PCCHC1108_3.jpg?v=1775472281"
+        ]
+      }
+    ],
+    "kurtis": [
+      {
+        "id": "k-real-1",
+        "title": "Blue Silk Floral Printed High and Low Top with Pocket",
+        "price": "Rs.5,694.00",
+        "image": "https://asopalav.in/cdn/shop/files/PKRTFJ1560.jpg?v=1779109893",
+        "hoverImage": "https://asopalav.in/cdn/shop/files/PKRTFJ1560_1.jpg?v=1779109893",
+        "images": [
+          "https://asopalav.in/cdn/shop/files/PKRTFJ1560.jpg?v=1779109893",
+          "https://asopalav.in/cdn/shop/files/PKRTFJ1560_1.jpg?v=1779109893",
+          "https://asopalav.in/cdn/shop/files/pkrtfj1560a-blue-silk-floral-printed-high-and-low-top-with-pocket_511ea8cb-9809-4475-9c33-db14e25bb2c9.webp?v=1753867344",
+          "https://asopalav.in/cdn/shop/files/pkrtfj1560b-blue-silk-floral-printed-high-and-low-top-with-pocket_f2a473eb-6a9b-46c4-b2e0-d9993ff84baf.webp?v=1753867344",
+          "https://asopalav.in/cdn/shop/files/pkrtfj1560c-blue-silk-floral-printed-high-and-low-top-with-pocket_965286c6-d476-43f2-a5e5-66bf443dd750.webp?v=1753867344"
+        ]
+      },
+      {
+        "id": "k-real-2",
+        "title": "Red Crepe Silk Printed Kaftan Style Tunic",
+        "price": "Rs.6,230.00",
+        "image": "https://asopalav.in/cdn/shop/files/pkrtgd1482a-red-crepe-silk-printed-kaftan-style-tunic_752170c9-8440-44bc-997b-6b152b12f199.webp?v=1753867331",
+        "hoverImage": "https://asopalav.in/cdn/shop/files/pkrtgd1482d-red-crepe-silk-printed-kaftan-style-tunic.webp?v=1747315976",
+        "images": [
+          "https://asopalav.in/cdn/shop/files/pkrtgd1482a-red-crepe-silk-printed-kaftan-style-tunic_752170c9-8440-44bc-997b-6b152b12f199.webp?v=1753867331",
+          "https://asopalav.in/cdn/shop/files/pkrtgd1482d-red-crepe-silk-printed-kaftan-style-tunic.webp?v=1747315976",
+          "https://asopalav.in/cdn/shop/files/pkrtgd1482b-red-crepe-silk-printed-kaftan-style-tunic_1ef40797-9b51-487c-a789-2104f4800641.webp?v=1753867331",
+          "https://asopalav.in/cdn/shop/files/pkrtgd1482c-red-crepe-silk-printed-kaftan-style-tunic_688e1465-81ac-4cac-bedc-47923208cec8.webp?v=1753867331"
+        ]
+      },
+      {
+        "id": "k-real-3",
+        "title": "Yellow Silk Intricate Thread Embroidery Kaftan Style Top",
+        "price": "Rs.7,123.00",
+        "image": "https://asopalav.in/cdn/shop/files/PKRTFJ1555.jpg?v=1779109807",
+        "hoverImage": "https://asopalav.in/cdn/shop/files/PKRTFJ1555_1.jpg?v=1779109807",
+        "images": [
+          "https://asopalav.in/cdn/shop/files/PKRTFJ1555.jpg?v=1779109807",
+          "https://asopalav.in/cdn/shop/files/PKRTFJ1555_1.jpg?v=1779109807",
+          "https://asopalav.in/cdn/shop/files/pkrtfj1555a-yellow-silk-intricate-thread-embroidery-kaftan-style-top_3d52f918-c0c4-4881-ae0c-760d8ff35588.webp?v=1753867348",
+          "https://asopalav.in/cdn/shop/files/pkrtfj1555b-yellow-silk-intricate-thread-embroidery-kaftan-style-top_0fabbe78-dd30-4943-b1e8-1f4d552e4a39.webp?v=1753867348",
+          "https://asopalav.in/cdn/shop/files/pkrtfj1555c-yellow-silk-intricate-thread-embroidery-kaftan-style-top_dd05af54-241e-4a5c-b200-21b5d38ba34b.webp?v=1753867348"
+        ]
+      },
+      {
+        "id": "k-real-4",
+        "title": "Pearl White Silk Intricate Thread Embroidery Kaftan Style Top",
+        "price": "Rs.7,123.00",
+        "image": "https://asopalav.in/cdn/shop/files/PKRTFJ1554.jpg?v=1779109739",
+        "hoverImage": "https://asopalav.in/cdn/shop/files/PKRTFJ1554_1.jpg?v=1779109739",
+        "images": [
+          "https://asopalav.in/cdn/shop/files/PKRTFJ1554.jpg?v=1779109739",
+          "https://asopalav.in/cdn/shop/files/PKRTFJ1554_1.jpg?v=1779109739",
+          "https://asopalav.in/cdn/shop/files/pkrtfj1554a-pearl-white-silk-intricate-thread-embroidery-kaftan-style-top_13035dfa-6930-45d1-a236-e787eaf7bbf4.webp?v=1753867349",
+          "https://asopalav.in/cdn/shop/files/pkrtfj1554b-pearl-white-silk-intricate-thread-embroidery-kaftan-style-top_cf97a37d-db7e-4176-81ed-7d0ebd6daa7b.webp?v=1753867349",
+          "https://asopalav.in/cdn/shop/files/pkrtfj1554c-pearl-white-silk-intricate-thread-embroidery-kaftan-style-top_8b382513-5858-4aeb-a441-02f37b63bc68.webp?v=1753867349"
+        ]
+      }
+    ]
+  }
+}

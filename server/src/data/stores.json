@@ -1,0 +1,74 @@
+[
+  {
+    "id": "satellite",
+    "city": "Ahmedabad",
+    "name": "Satellite – Ahmedabad",
+    "shortName": "Satellite",
+    "address": "Asopalav House, 132 Ft. Ring Road, Shivranjani Cross Road, Opp. Keshav Capital, Ambawadi, Ahmedabad, Gujarat 380015",
+    "phone": "+91 99250 08050",
+    "hours": "Mon–Sun: 10:30 AM–8:30 PM",
+    "specialty": "Bridal Couture, Sarees & Personal Styling Suite",
+    "image": "https://asopalav.in/cdn/shop/files/Asopalav_Satellite_370x.jpg?v=1747469276",
+    "mapUrl": "https://maps.google.com/?q=Asopalav+Satellite+Ahmedabad"
+  },
+  {
+    "id": "ashram-road",
+    "city": "Ahmedabad",
+    "name": "Ashram Road – Ahmedabad",
+    "shortName": "Ashram Road",
+    "address": "Shalin Complex, Nehru Bridge Corner, Ashram Road, Ellisbridge, Ahmedabad, Gujarat 380009",
+    "phone": "+91 79 2657 9704",
+    "hours": "Mon–Sun: 10:30 AM–8:30 PM",
+    "specialty": "Contemporary Kurtis, Silk Sarees & Occasion Wear",
+    "image": "https://asopalav.in/cdn/shop/files/Asopalav_-_Ashram_Road_370x.jpg?v=1747470462",
+    "mapUrl": "https://maps.google.com/?q=Asopalav+Ashram+Road+Ahmedabad"
+  },
+  {
+    "id": "vadaj",
+    "city": "Ahmedabad",
+    "name": "Vadaj – Ahmedabad",
+    "shortName": "Vadaj",
+    "address": "Poonam Arcade, Nava Vadaj Circle, Bhimjipura, Ahmedabad, Gujarat 380013",
+    "phone": "+91 97273 88899",
+    "hours": "Mon–Sun: 10:30 AM–8:30 PM",
+    "specialty": "Everyday Ethnic, Festive Kurtis & Ready Sets",
+    "image": "https://asopalav.in/cdn/shop/files/Asopalav_-_Vadaj_370x.jpg?v=1747470462",
+    "mapUrl": "https://maps.google.com/?q=Asopalav+Nava+Vadaj+Ahmedabad"
+  },
+  {
+    "id": "ratanpole",
+    "city": "Ahmedabad",
+    "name": "Ratanpole – Ahmedabad",
+    "shortName": "Ratanpole",
+    "address": "Ratanpole Market, Near Golwad, Old City, Ahmedabad, Gujarat 380001",
+    "phone": "+91 79 2535 7010",
+    "hours": "Mon–Sun: 10:00 AM–8:30 PM",
+    "specialty": "Founding Boutique · Classic Patola & Gharchola",
+    "image": "https://asopalav.in/cdn/shop/files/Asopalav_Rantanpole_370x.jpg?v=1747470462",
+    "mapUrl": "https://maps.google.com/?q=Asopalav+Ratanpole+Ahmedabad"
+  },
+  {
+    "id": "surat",
+    "city": "Surat",
+    "name": "Parle Point – Surat",
+    "shortName": "Surat",
+    "address": "Parle Point, Meghdoot Society, Athwalines, Surat, Gujarat 395007",
+    "phone": "+91 99252 25210",
+    "hours": "Mon–Sat: 11:00 AM–8:00 PM · Sun: 11:00 AM–7:00 PM",
+    "specialty": "Bridal Trousseau, Designer Sarees & Festive Edit",
+    "image": "https://asopalav.in/cdn/shop/files/Asopalav_Baroda_370x.jpg?v=1747470462",
+    "mapUrl": "https://maps.google.com/?q=Asopalav+Parle+Point+Surat"
+  },
+  {
+    "id": "baroda",
+    "city": "Vadodara",
+    "name": "OP Road – Baroda",
+    "shortName": "Baroda",
+    "address": "Ruchi Pinnacle, Vikasnagar Society, Old Padra Road, Vadodara, Gujarat 390007",
+    "phone": "+91 99246 60088",
+    "hours": "Mon–Sun: 10:30 AM–8:30 PM",
+    "specialty": "Festive Lehengas, Trousseau & Salwar Ensembles",
+    "image": "https://asopalav.in/cdn/shop/files/Asopalav_Baroda_370x.jpg?v=1747470462",
+    "mapUrl": "https://maps.google.com/?q=Asopalav+Old+Padra+Road+Vadodara"
+  }
+]
