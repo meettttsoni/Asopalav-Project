@@ -105,6 +105,9 @@ function SignIn() {
               id="signin-email"
               type="email"
               autoComplete="email"
+              autoCapitalize="none"
+              autoCorrect="off"
+              spellCheck={false}
               value={email}
               onChange={(e) => {
                 setEmail(e.target.value);
@@ -123,6 +126,9 @@ function SignIn() {
                 id="signin-password"
                 type={showPassword ? 'text' : 'password'}
                 autoComplete="current-password"
+                autoCapitalize="none"
+                autoCorrect="off"
+                spellCheck={false}
                 value={password}
                 onChange={(e) => {
                   setPassword(e.target.value);

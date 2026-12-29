@@ -164,6 +164,9 @@ function SignUp() {
               id="signup-email"
               type="email"
               autoComplete="email"
+              autoCapitalize="none"
+              autoCorrect="off"
+              spellCheck={false}
               value={email}
               onChange={(e) => {
                 setEmail(e.target.value);
@@ -182,6 +185,9 @@ function SignUp() {
                 id="signup-password"
                 type={showPassword ? 'text' : 'password'}
                 autoComplete="new-password"
+                autoCapitalize="none"
+                autoCorrect="off"
+                spellCheck={false}
                 value={password}
                 onChange={(e) => {
                   setPassword(e.target.value);
@@ -230,6 +236,9 @@ function SignUp() {
                 id="signup-confirm"
                 type={showConfirmPassword ? 'text' : 'password'}
                 autoComplete="new-password"
+                autoCapitalize="none"
+                autoCorrect="off"
+                spellCheck={false}
                 value={confirmPassword}
                 onChange={(e) => {
                   setConfirmPassword(e.target.value);

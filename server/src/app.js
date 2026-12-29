@@ -12,6 +12,7 @@ const inquiryRoutes = require('./routes/inquiryRoutes');
 const chatRoutes = require('./routes/chatRoutes');
 const adminRoutes = require('./routes/adminRoutes');
 const { ensureDefaultAdmin } = require('./scripts/seedAdmin');
+const { hasMongo } = require('./utils/jsonStore');
 
 const app = express();
 
@@ -61,6 +62,7 @@ app.get('/api/health', (_req, res) => {
     success: true,
     service: 'Asopalav API',
     status: 'running',
+    storage: hasMongo() ? 'mongodb' : 'json',
     timestamp: new Date().toISOString()
   });
 });
